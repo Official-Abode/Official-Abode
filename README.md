@@ -55,7 +55,7 @@ This repository serves as my **official portfolio** to showcase:
 ---
 
 ## 📬 Contact
-📧 **Email:** [info@abdulrahman-binhamdi.com](mailto:info@abdulrahman-binhamdi.com)
+📧 **Email:** [info@abdoulrhman-hamdy.com](mailto:info@abdoulrhman-hamdy.com)
 📍 **Location:** Cairo, Egypt
 
 ---
